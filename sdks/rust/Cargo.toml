@@ -1,0 +1,15 @@
+[package]
+name = "biglybt-sdk"
+version = "0.1.0"
+edition = "2021"
+description = "Standalone pure-Rust SDK for BiglyBT decentralized protocols (DDB/AzDHT, azmsgsync, azrating, Tag Exchange, Comments)"
+
+[lib]
+name = "biglybt_sdk"
+path = "src/lib.rs"
+
+[[bin]]
+name = "biglybt-sdk"
+path = "src/main.rs"
+
+[dependencies]
